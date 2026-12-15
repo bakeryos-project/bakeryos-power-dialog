@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.bakeryos.powerdialog</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>BakeryOS Power Dialog</name>
+  <summary>Shut down, restart, suspend, log out, or lock the screen</summary>
+  <description>
+    <p>A small GTK4/libadwaita dialog in the style of the Windows Alt+F4
+    shutdown window. Choose Shut Down, Restart, Suspend, Hibernate, Log Out,
+    or Lock Screen, then confirm. Actions are sent to systemd-logind and
+    GNOME session services over D-Bus.</p>
+    <p>On BakeryOS the bakeryos-gnome-extension binds Alt+F4 on the
+    desktop to this dialog, while Alt+F4 inside an app keeps closing
+    that app as usual.</p>
+  </description>
+  <developer id="org.bakeryos">
+    <name>smtdfc</name>
+  </developer>
+  <launchable type="desktop-id">org.bakeryos.powerdialog.desktop</launchable>
+  <provides>
+    <binary>bakeryos-power-dialog</binary>
+  </provides>
+  <categories>
+    <category>Utility</category>
+    <category>System</category>
+  </categories>
+  <releases>
+    <release version="0.1.0" date="2026-12-12">
+      <description>
+        <p>Initial release: GTK4 power dialog with logind-backed actions
+        and an optional Alt+F4 keybinding installer.</p>
+      </description>
+    </release>
+  </releases>
+  <url type="homepage">https://github.com/bakeryos-project/bakeryos-power-dialog</url>
+  <url type="bugtracker">https://github.com/bakeryos-project/bakeryos-power-dialog/issues</url>
+</component>

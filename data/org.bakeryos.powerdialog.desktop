@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=BakeryOS Power Dialog
+GenericName=Power Dialog
+Comment=Shut down, restart, suspend, log out, or lock the screen
+Exec=bakeryos-power-dialog
+Icon=org.bakeryos.powerdialog
+Terminal=false
+Type=Application
+Categories=Utility;System;
+Keywords=GTK;shutdown;restart;suspend;logout;lock;power;
+NoDisplay=true
+StartupNotify=true
